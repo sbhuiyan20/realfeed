@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RealFeed Support</title>
+  <meta name="description" content="RealFeed support: enable the Safari extension, approve held posts, adjust sensitivity, troubleshoot filtering, and contact the developer.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="icon.png" alt="">RealFeed</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html" aria-current="page">Support</a>
+  </nav>
+</header>
+<main>
+  <p class="eyebrow">Support</p>
+  <h1>Help with RealFeed</h1>
+  <p class="lede">RealFeed holds likely AI-generated, bot-like, spam, and potentially harmful AI-generated posts filtered in Safari until you approve them.</p>
+
+  <div class="toc">
+    <a href="#setup">Setup</a>
+    <a href="#approval">Held posts</a>
+    <a href="#settings">Settings</a>
+    <a href="#troubleshooting">Troubleshooting</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <h2 id="setup">Turn RealFeed on</h2>
+  <ol>
+    <li>Install and open the RealFeed app.</li>
+    <li>Open iPhone <strong>Settings</strong>.</li>
+    <li>Tap <strong>Apps</strong>, then <strong>Safari</strong>, then <strong>Extensions</strong>.</li>
+    <li>Tap <strong>RealFeed</strong> and turn on <strong>Allow Extension</strong>.</li>
+    <li>Allow RealFeed for Facebook, Instagram, and X.</li>
+    <li>Open one of those sites in Safari and refresh the feed.</li>
+  </ol>
+  <p class="callout"><strong>Important:</strong> RealFeed works in Safari. Apple does not allow a Safari extension to filter inside the separate Facebook, Instagram, or X apps.</p>
+
+  <h2 id="approval">When a post is held</h2>
+  <p>A held post stays filtered behind a banner showing its score, category, author, and reasons. You choose what happens next:</p>
+  <ul>
+    <li><strong>Approve &amp; show</strong> — reveals that post and remembers your approval on this device.</li>
+    <li><strong>Keep filtered</strong> — leaves that post hidden behind the warning.</li>
+    <li><strong>Always allow author</strong> — stops RealFeed from filtering that author locally.</li>
+    <li><strong>Block author locally</strong> — holds that author's posts filtered inside RealFeed. It does not block them on Facebook, Instagram, or X.</li>
+  </ul>
+  <p>Potentially harmful AI-generated content is marked with a red held-for-approval banner. RealFeed does not automatically report it. If a post is a real deepfake, scam, sexual image, threat, or child-safety risk, use the platform's own Report button and, where appropriate, local emergency or law-enforcement channels.</p>
+
+  <h2 id="settings">Adjust filtering</h2>
+  <p>Tap the RealFeed button in Safari to open its settings.</p>
+  <ul>
+    <li><strong>Hold until I approve</strong> is the default and recommended mode.</li>
+    <li><strong>Blur</strong> keeps the post outline visible but unreadable until approval.</li>
+    <li><strong>Hide</strong> keeps only the warning banner.</li>
+    <li><strong>Label only</strong> warns without filtering the post.</li>
+    <li><strong>Sensitivity:</strong> lower numbers hold more posts and create more false positives; higher numbers hold fewer.</li>
+    <li>You can separately control AI, bot/spam, engagement-bait, and potentially harmful content detection.</li>
+  </ul>
+
+  <h2 id="troubleshooting">Troubleshooting</h2>
+  <h3>Nothing is being filtered</h3>
+  <ul>
+    <li>Confirm you are using Safari, not the Facebook, Instagram, or X app.</li>
+    <li>Confirm RealFeed is allowed in Settings &gt; Apps &gt; Safari &gt; Extensions.</li>
+    <li>Confirm website access is allowed for the site you are viewing.</li>
+    <li>Refresh the page after enabling RealFeed or changing website access.</li>
+    <li>Open the RealFeed popup and confirm it is turned on and sensitivity is not set too high.</li>
+  </ul>
+
+  <h3>Too many ordinary posts are held</h3>
+  <ul>
+    <li>Raise sensitivity from 55 toward 65 or 75.</li>
+    <li>Use <strong>Always allow author</strong> for friends, family, and creators you trust.</li>
+    <li>Turn off “Also label possible posts” if you enabled it.</li>
+  </ul>
+
+  <h3>AI or bot posts are getting through</h3>
+  <ul>
+    <li>Lower sensitivity toward 45 or 35.</li>
+    <li>Keep harmful-content detection and “Always blur potentially harmful content” on.</li>
+    <li>Remember that no filter can identify every AI image, video, or bot account, especially when a platform provides no AI label and the account shows few visible signals.</li>
+  </ul>
+
+  <h3>An approved post is held again</h3>
+  <p>Approval is remembered for that author and post text on this device. If the author edits the post, the platform changes its visible text, or you clear RealFeed approvals, it may be held again for a new decision.</p>
+
+  <h2 id="contact">Contact support</h2>
+  <p>Open a support request on GitHub:</p>
+  <p><a class="button" href="https://github.com/sbhuiyan20/realfeed/issues/new">Contact RealFeed support</a></p>
+  <p>Please include:</p>
+  <ul>
+    <li>Your iPhone model and iOS version</li>
+    <li>The website: Facebook, Instagram, or X</li>
+    <li>What you expected and what happened</li>
+    <li>A screenshot if it does not expose private information</li>
+  </ul>
+  <p class="callout danger"><strong>Never send</strong> passwords, verification codes, private keys, seed phrases, payment details, or other secrets in a support request.</p>
+</main>
+<footer>
+  <span>© 2026 Shaminuzzaman Bhuiyan</span>
+  <a href="index.html">Home</a>
+  <a href="privacy.html">Privacy Policy</a>
+</footer>
+</body>
+</html>

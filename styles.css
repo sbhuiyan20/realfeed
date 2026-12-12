@@ -66,3 +66,34 @@ code { background: #232b3d; padding: 2px 6px; border-radius: 6px; color: #fff; }
   nav { gap: 12px; justify-content: flex-end; }
   main { padding-top: 34px; }
 }
+
+/* Top-tier clean visualization + pricing */
+body { background:
+  radial-gradient(circle at 12% 0%, rgba(124,58,237,.34) 0, transparent 34rem),
+  radial-gradient(circle at 88% 8%, rgba(245,179,1,.20) 0, transparent 30rem),
+  radial-gradient(circle at 50% 110%, rgba(14,165,233,.18) 0, transparent 36rem),
+  var(--bg);
+}
+main { width: min(1120px, calc(100% - 36px)); }
+.hero { grid-template-columns: 1.05fr .95fr; gap: 42px; }
+.phone-card { border-radius: 34px; padding: 18px; background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.045)); backdrop-filter: blur(18px); }
+.visual-stack { display: grid; gap: 12px; }
+.visual-row { display: flex; gap: 13px; align-items: flex-start; padding: 15px; border-radius: 18px; background: rgba(0,0,0,.30); border: 1px solid rgba(255,255,255,.10); }
+.visual-row .dot { width: 34px; height: 34px; flex: 0 0 34px; display: grid; place-items: center; border-radius: 12px; font-weight: 900; background: rgba(255,255,255,.10); }
+.visual-row strong { display: block; }
+.visual-row p { margin: 2px 0 0; color: var(--muted); }
+.visual-row.green strong { color: var(--green); }
+.visual-row.yellow strong { color: var(--accent-2); }
+.visual-row.blue strong { color: #93c5fd; }
+.visual-row.red strong { color: #ffb3b3; }
+.visual-row.purple strong { color: #d8b4fe; }
+.pricing { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; margin-top: 20px; }
+.price-card { position: relative; padding: 26px; border-radius: 28px; background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.045)); border: 1px solid var(--line); box-shadow: 0 24px 70px rgba(0,0,0,.32); }
+.price-card.featured { border-color: rgba(245,179,1,.78); }
+.badge { display: inline-block; padding: 5px 10px; border-radius: 999px; background: var(--accent); color: #171106; font-size: 13px; font-weight: 900; }
+.price { font-size: clamp(34px, 5vw, 52px); line-height: 1; font-weight: 900; letter-spacing: -.04em; margin: 18px 0 8px; }
+.price small { font-size: 16px; color: var(--muted); letter-spacing: 0; }
+.price-card ul { padding-left: 20px; }
+.price-card .button { width: 100%; text-align: center; margin-top: 14px; }
+.fine-print { color: var(--muted); font-size: 14px; }
+@media (max-width: 760px) { .pricing { grid-template-columns: 1fr; } }
